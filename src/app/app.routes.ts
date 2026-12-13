@@ -35,6 +35,7 @@ import {Activitat20251221Component} from "./pages/activitats/activitat20251221/a
 import {Activitat20260314Component} from "./pages/activitats/activitat20260314/activitat20260314.component";
 import {Activitat20260927Component} from "./pages/activitats/activitat20260927/activitat20260927.component";
 import {Activitat20261205Component} from "./pages/activitats/activitat20261205/activitat20261205.component";
+import {Activitat20261220Component} from "./pages/activitats/activitat20261220/activitat20261220.component";
 
 export const routes: Routes = [
   { path: '', redirectTo: 'home', pathMatch: 'full' },
@@ -72,6 +73,7 @@ export const routes: Routes = [
   { path: 'activitat20260314', component: Activitat20260314Component },
   { path: 'activitat20260927', component: Activitat20260927Component },
   { path: 'activitat20261205', component: Activitat20261205Component },
+  { path: 'activitat20261220', component: Activitat20261220Component },
 
   { path: 'activitatcolonies20212022', component: Activitatcolonies20212022Component },
 
